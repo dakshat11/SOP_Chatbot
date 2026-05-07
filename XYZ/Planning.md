@@ -30,3 +30,11 @@ Client uploads SOPs -> Employee query's the Chatbot ->LLM model calls the RAG to
 2. the developed the schemas (chat and pdf/sop schemas)
 3. wrote ingestion pipeline for sop in sops service.
 4. 
+
+
+
+# THINGS TO FOCUS ON 
+External communication 
+1. LLM api call (chat / embedding for rag)  -- Ollama model [LOCAL]
+2. Vector DB API call (storing SOPs) -- Chroma DB [LOCAL]
+3. Hosting the App Cloud platform -- Local hosting.
